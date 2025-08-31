@@ -1,0 +1,25 @@
+# Binários
+server
+client
+*.exe
+
+# Banco de dados local
+database.db
+*.db
+
+# Arquivo de cotação gerado
+cotacao.txt
+
+# Go
+*.log
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
